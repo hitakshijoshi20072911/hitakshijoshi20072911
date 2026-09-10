@@ -26,14 +26,15 @@
 
 ##  A Few Highlights
 
-1. Delhi AI Grind Hackathon Winner
-2. Computer Vision Research Intern 
-3. Open Source Contributor
-4. Full Stack Developer
-5. HackEnergy 1.0 Runner Up
-6. 3x Hackathon Finalist
-7. B.Tech Information Technology @ IGDTUW
-8. Interested in AI Research, Computer Vision & Intelligent Systems
+1. Winner Decode SIH - Bharat Nirmaan Track + Runner Up in Render Track
+2. Delhi AI Grind Hackathon Winner
+3. Computer Vision Research Intern 
+4. Open Source Contributor
+5. Full Stack Developer
+6. HackEnergy 1.0 Runner Up
+7. 7x Hackathon Finalist
+8. B.Tech Information Technology @ IGDTUW
+9. Interested in AI Research, Computer Vision & Intelligent Systems
 
 ---
 
