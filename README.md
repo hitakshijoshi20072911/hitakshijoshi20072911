@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" alt="Abstract digital terrain, point-cloud landscape and geospatial AI visualization" width="100%" />
+  <img src="assets/Hitakshi Joshi_ AI Across the Cosmos.png" alt="Abstract digital terrain, point-cloud landscape and geospatial AI visualization" width="100%" />
   <h1>Hitakshi Joshi</h1>
   <p><strong>AI/ML · Computer Vision · Intelligent Systems · Full-Stack Engineering</strong></p>
   <p>
